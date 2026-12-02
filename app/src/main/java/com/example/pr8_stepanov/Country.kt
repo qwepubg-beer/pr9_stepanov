@@ -1,13 +1,14 @@
 package com.example.pr8_stepanov
 
-data class Country(
-    val name: Name?,
-    val capital: List<String>?,
-    val population: Long?,
-    val region: String?
-)
+import com.google.gson.annotations.SerializedName
 
-data class Name(
-    val common: String?,
-    val official: String?
+data class Country(
+    @SerializedName("name")
+    val name: String?,
+    @SerializedName("capital")
+    val capital: String?,
+    @SerializedName("population")
+    val population: Long?,
+    @SerializedName("region")
+    val region: String?
 )
